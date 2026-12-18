@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello world, I'm FastImmortalCicada 🛰️
 
-<!--
-**FastImmortalCicada/FastImmortalCicada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer who into surfing and coffee brewing
 
-Here are some ideas to get you started:
+> Mobile developer · JavaScript · conversational Bulgarian 🌱 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🎯 Interested in distributed systems and open source
+- ⚡ Fun fact: I still keep a TODO.txt.
+- 🔭 Currently building an open-source library
+- 📍 Based in Yokohama Japan
+
+### Tech I use
+
+`Scala` · `SQL` · `Python & SQL` · `Dart` · `C++` · `TypeScript`
+
+### Away from the keyboard
+
+Into astronomy and bug bounties. Usually outside when the weather cooperates.
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
